@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>rhode | douglas — Pocket Blush Launch</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <div class="page-shell">
+
+    <!-- INTRO -->
+    <section class="intro-screen" id="introScreen" aria-label="Welcome screen">
+      <canvas class="petal-canvas" id="petalCanvas" aria-hidden="true"></canvas>
+
+      <div class="intro-inner">
+        <p class="intro-kicker">— private launch evening —</p>
+
+        <h1 class="opening-title" aria-label="rhode × douglas">
+          <span class="word" data-word="rhode">
+            <span class="char">r</span>
+            <span class="char">h</span>
+            <span class="char">o</span>
+            <span class="char">d</span>
+            <span class="char">e</span>
+          </span>
+
+          <span class="divider" aria-hidden="true"></span>
+
+          <span class="word" data-word="douglas">
+            <span class="char">D</span>
+            <span class="char">o</span>
+            <span class="char">u</span>
+            <span class="char">g</span>
+            <span class="char">l</span>
+            <span class="char">a</span>
+            <span class="char">s</span>
+          </span>
+        </h1>
+
+        <p class="opening-announcement">pocket blush</p>
+
+        <button class="intro-btn" id="enterBtn">
+          <span class="btn-bg" aria-hidden="true"></span>
+
+          <span class="btn-label" data-ka="open invitation" data-en="open invitation">
+            open invitation
+          </span>
+
+          <svg class="btn-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- TOP BAR -->
+    <header class="topbar" role="banner">
+      <a href="#hero" class="brand-mark">
+        rhode <span aria-hidden="true"></span> douglas
+      </a>
+
+      <div class="top-actions">
+        <button class="lang-btn active" data-lang="ka" aria-label="Georgian">ქარ</button>
+        <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="section hero-section" id="hero" aria-label="Hero">
+        <div class="hero-bg" aria-hidden="true">
+          <img src="1.png" alt="" />
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-eyebrow">private beauty launch</p>
+
+          <h1 class="hero-title">Pocket Blush</h1>
+
+          <p
+            class="hero-lead"
+            data-ka="rhode-ის Pocket Blush-ის ოფიციალური პრეზენტაცია Douglas-ში."
+            data-en="The official Pocket Blush launch at Douglas."
+          >
+            rhode-ის Pocket Blush-ის ოფიციალური პრეზენტაცია Douglas-ში.
+          </p>
+
+          <div class="hero-meta">
+            <span data-ka="თბილისი" data-en="Tbilisi">თბილისი</span>
+            <span>24 . 09 . 2026</span>
+            <span>19:00</span>
+          </div>
+
+          <a href="#rsvp" class="hero-cta">
+            <span data-ka="დასწრების დადასტურება" data-en="Confirm Attendance">
+              დასწრების დადასტურება
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- INVITATION TEXT -->
+      <section class="section invitation-section" aria-label="Invitation">
+        <div class="invitation-layout">
+          <p
+            class="section-label"
+            data-ka="მოსაწვევი"
+            data-en="invitation"
+          >
+            მოსაწვევი
+          </p>
+
+          <h3
+            data-ka="საღამო, სადაც სილამაზე ახალ ელფერს იძენს."
+            data-en="an evening that begins a new glow."
+          >
+            საღამო, სადაც სილამაზე ახალ ელფერს იძენს.
+          </h3>
+
+          <p
+            data-ka="გეპატიჟებით გამორჩეულ საღამოზე, რომელიც Douglas-ში rhode-ის ოფიციალურ გამოჩენასა და Pocket Blush-ის პრეზენტაციას ეძღვნება. ეს არის ექსკლუზიური შესაძლებლობა, აღმოაჩინოთ სილამაზის ახალი სტანდარტები სხვებზე ადრე."
+            data-en="Join us for a special beauty evening celebrating the official arrival of rhode at Douglas and the launch of Pocket Blush. A first look for those who feel beauty, style and mood before everyone else."
+          >
+            გეპატიჟებით გამორჩეულ საღამოზე, რომელიც Douglas-ში rhode-ის ოფიციალურ გამოჩენასა და Pocket Blush-ის პრეზენტაციას ეძღვნება. ეს არის ექსკლუზიური შესაძლებლობა, აღმოაჩინოთ სილამაზის ახალი სტანდარტები სხვებზე ადრე.
+          </p>
+
+          <div class="invitation-line" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- LAUNCH -->
+      <section class="section launch-section" aria-label="Product launch">
+        <div class="launch-image">
+          <div class="image-frame">
+            <img src="2.png" alt="rhode Pocket Blush — creamy blush compact" />
+          </div>
+
+          <div class="image-tag" aria-hidden="true">
+            pocket blush
+          </div>
+        </div>
+
+        <div class="launch-copy">
+          <p
+            class="section-label"
+            data-ka="წარდგენა"
+            data-en="the launch"
+          >
+            წარდგენა
+          </p>
+
+          <h3
+            data-ka="ნაზი ფერი, შექმნილი თქვენი რიტმისთვის."
+            data-en="a flush of color, made to move with you."
+          >
+            ნაზი ფერი, შექმნილი თქვენი რიტმისთვის.
+          </h3>
+
+          <p
+            data-ka="Pocket Blush — ეს არის კრემოვანი ტექსტურა, რომელიც კანს ბუნებრივ ბზინვარებას და ჯანსაღ იერს ანიჭებს. სუფთა, მარტივი და ზუსტად ისეთივე უპრეტენზიო, როგორიც rhode-ის ესთეტიკაა."
+            data-en="Pocket Blush is a soft, creamy flush of color made for natural glow — clean, easy and effortless, just like the rhode aesthetic."
+          >
+            Pocket Blush — ეს არის კრემოვანი ტექსტურა, რომელიც კანს ბუნებრივ ბზინვარებას და ჯანსაღ იერს ანიჭებს. სუფთა, მარტივი და ზუსტად ისეთივე უპრეტენზიო, როგორიც rhode-ის ესთეტიკაა.
+          </p>
+        </div>
+      </section>
+
+      <!-- EVENING FORMAT -->
+      <section class="section experience-section" aria-label="Evening format">
+        <div class="experience-header">
+          <p
+            class="section-label"
+            data-ka="საღამოს ფორმატი"
+            data-en="evening format"
+          >
+            საღამოს ფორმატი
+          </p>
+
+          <h3
+            data-ka="მინიმალისტური პრეზენტაცია, ცოცხალი ემოციები და სუფთა სილამაზე."
+            data-en="soft launch, real moments, clean beauty."
+          >
+            მინიმალისტური პრეზენტაცია, ცოცხალი ემოციები და სუფთა სილამაზე.
+          </h3>
+        </div>
+
+        <ol class="experience-list" aria-label="Evening programme">
+          <li>
+            <span class="exp-num" aria-hidden="true">01</span>
+            <p data-ka="Pocket Blush-ის გაცნობა" data-en="Pocket Blush first look">
+              Pocket Blush-ის გაცნობა
+            </p>
+          </li>
+
+          <li>
+            <span class="exp-num" aria-hidden="true">02</span>
+            <p data-ka="ტონების ტესტირება და skincare" data-en="shade testing & skin-prep moments">
+              ტონების ტესტირება და skincare
+            </p>
+          </li>
+
+          <li>
+            <span class="exp-num" aria-hidden="true">03</span>
+            <p data-ka="სპეციალური ზონები კონტენტისთვის" data-en="creator content corners">
+              სპეციალური ზონები კონტენტისთვის
+            </p>
+          </li>
+
+          <li>
+            <span class="exp-num" aria-hidden="true">04</span>
+            <p data-ka="Douglas-ს საჩუქრები" data-en="Douglas beauty gift moment">
+              Douglas-ს საჩუქრები
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- DETAILS -->
+      <section class="section details-section" aria-label="Event details">
+        <div class="details-editorial">
+          <p
+            class="section-label"
+            data-ka="დეტალები"
+            data-en="details"
+          >
+            დეტალები
+          </p>
+
+          <h3
+            data-ka="თბილისი, მხოლოდ ერთი საღამოთი."
+            data-en="Tbilisi, one night only."
+          >
+            თბილისი, მხოლოდ ერთი საღამოთი.
+          </h3>
+
+          <p
+            data-ka="ღონისძიება გაიმართება Douglas Beauty Space-ში — მშვიდ, ესთეტიკურ და კამერებისთვის იდეალურ გარემოში, სადაც მთავარი აქცენტი პროდუქტზე, კანის მოვლასა და ბუნებრივ ნათებაზე გაკეთდება."
+            data-en="The event takes place at Douglas Beauty Space — a quiet, clean and camera-ready setting focused on product, skin and natural glow."
+          >
+            ღონისძიება გაიმართება Douglas Beauty Space-ში — მშვიდ, ესთეტიკურ და კამერებისთვის იდეალურ გარემოში, სადაც მთავარი აქცენტი პროდუქტზე, კანის მოვლასა და ბუნებრივ ნათებაზე გაკეთდება.
+          </p>
+        </div>
+
+        <dl class="details-list">
+          <div>
+            <dt data-ka="თარიღი" data-en="date">თარიღი</dt>
+            <dd>24 September 2026</dd>
+          </div>
+
+          <div>
+            <dt data-ka="დრო" data-en="time">დრო</dt>
+            <dd>19:00</dd>
+          </div>
+
+          <div>
+            <dt data-ka="ლოკაცია" data-en="location">ლოკაცია</dt>
+            <dd>Douglas Beauty Space, Tbilisi</dd>
+          </div>
+
+          <div>
+            <dt data-ka="ფორმატი" data-en="format">ფორმატი</dt>
+            <dd>private creator launch</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- DRESS CODE -->
+      <section class="section dress-section" aria-label="Dress code">
+        <div class="dress-copy">
+          <p
+            class="section-label"
+            data-ka="დრესკოდი"
+            data-en="dress code"
+          >
+            დრესკოდი
+          </p>
+
+          <h3
+            data-ka="ნაზი, სუფთა, დახვეწილი."
+            data-en="soft, clean, effortless."
+          >
+            ნაზი, სუფთა, დახვეწილი.
+          </h3>
+
+          <p
+            data-ka="ღია ნეიტრალური ტონები: სპილოს ძვლისფერი, შვრიისფერი, ქვიშისფერი, ნაცრისფერი ან ღია ქვისფერი. სუფთა ხაზები, მინიმალისტური ფორმები და ბუნებრივი იერი."
+            data-en="Light neutral tones — ivory, oat, sand, stone or soft grey. Clean lines, minimal shapes and natural glow."
+          >
+            ღია ნეიტრალური ტონები: სპილოს ძვლისფერი, შვრიისფერი, ქვიშისფერი, ნაცრისფერი ან ღია ქვისფერი. სუფთა ხაზები, მინიმალისტური ფორმები და ბუნებრივი იერი.
+          </p>
+
+          <div class="palette" role="list" aria-label="Dress code colour palette">
+            <span class="tone tone-1" role="listitem" aria-label="Ivory"></span>
+            <span class="tone tone-2" role="listitem" aria-label="Oat"></span>
+            <span class="tone tone-3" role="listitem" aria-label="Sand"></span>
+            <span class="tone tone-4" role="listitem" aria-label="Blush stone"></span>
+            <span class="tone tone-5" role="listitem" aria-label="Soft grey"></span>
+          </div>
+        </div>
+
+        <div class="dress-image">
+          <div class="image-frame">
+            <img src="3.png" alt="soft neutral dress code inspiration" />
+          </div>
+        </div>
+      </section>
+
+      <!-- RSVP -->
+      <section class="section rsvp-section" id="rsvp" aria-label="RSVP">
+        <div class="rsvp-copy">
+          <p class="section-label">rsvp</p>
+
+          <h3
+            data-ka="დაჯავშნე შენი ადგილი"
+            data-en="your place at the evening"
+          >
+            დაჯავშნე შენი ადგილი
+          </h3>
+
+          <p
+            data-ka="გთხოვთ, დაადასტუროთ დასწრება, რათა Douglas-ს გუნდი თქვენს მისაღებად წინასწარ მოემზადოს."
+            data-en="Please confirm your attendance so the Douglas team can prepare your experience in advance."
+          >
+            გთხოვთ, დაადასტუროთ დასწრება, რათა Douglas-ს გუნდი თქვენს მისაღებად წინასწარ მოემზადოს.
+          </p>
+        </div>
+
+        <form class="rsvp-form" novalidate aria-label="RSVP form">
+          <div class="form-field">
+            <input
+              type="text"
+              name="name"
+              id="field-name"
+              required
+              placeholder=" "
+              autocomplete="name"
+            />
+            <label for="field-name" data-ka="სახელი და გვარი" data-en="full name">
+              სახელი და გვარი
+            </label>
+          </div>
+
+          <div class="form-field">
+            <input
+              type="text"
+              name="instagram"
+              id="field-ig"
+              placeholder=" "
+              autocomplete="off"
+            />
+            <label for="field-ig">@instagram</label>
+          </div>
+
+          <div class="form-field form-field--select">
+            <select name="attendance" id="field-att" required>
+              <option value="" disabled selected></option>
+              <option value="yes" data-ka="დიახ, დავესწრები" data-en="yes, I'll attend">
+                დიახ, დავესწრები
+              </option>
+              <option value="no" data-ka="ვერ შევძლებ" data-en="I can't attend">
+                ვერ შევძლებ
+              </option>
+            </select>
+
+            <label for="field-att" data-ka="დასწრება" data-en="attendance">
+              დასწრება
+            </label>
+
+            <svg class="select-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="form-field">
+            <textarea
+              name="message"
+              id="field-note"
+              rows="3"
+              placeholder=" "
+            ></textarea>
+            <label for="field-note" data-ka="შენიშვნა" data-en="note">
+              შენიშვნა
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn" aria-live="polite">
+            <span class="btn-bg" aria-hidden="true"></span>
+
+            <span class="btn-label" data-ka="დადასტურება" data-en="confirm rsvp">
+              დადასტურება
+            </span>
+
+            <span class="btn-check" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+        </form>
+      </section>
+
+      <!-- CLOSING -->
+      <section class="section closing-section" aria-label="Closing">
+        <div class="closing-bg" aria-hidden="true">
+          <img src="6.png" alt="" />
+        </div>
+
+        <div class="closing-content">
+          <p class="closing-brand">
+            rhode <span aria-hidden="true"></span> douglas
+          </p>
+
+          <h3 class="closing-headline" aria-label="see you in the glow.">
+            <span
+              class="typewriter"
+              data-text="see you in the glow."
+              data-ka-text="მოუთმენლად ველით თქვენთან შეხვედრას."
+            ></span>
+          </h3>
+
+          <p class="closing-date" aria-label="24 September 2026, Tbilisi">
+            24 Sep 2026 &nbsp;—&nbsp; Tbilisi
+          </p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
